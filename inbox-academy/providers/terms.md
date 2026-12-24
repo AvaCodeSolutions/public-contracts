@@ -1,6 +1,6 @@
 # InboxAcademy: Course Provider Terms of Service
 
-**Effective Date:** January 7, 2027
+**Effective Date:** January 1, 2027
 **Legal Entity:** AvaCode Solutions LLC-FZ
 **Registered in:** Meydan Free Zone, Dubai, UAE
 **Contact:** legal@inboxacademy.io
@@ -82,7 +82,7 @@ Paid Subscriptions are billed and managed through Stripe. Usage beyond the limit
 
 We shall send a reminder to the email address associated with your account before the setup period ends and before the trial period ends. You may cancel at any time during either period, as described below, and you will not be charged for the plan.
 
-If you signed up for a free trial before January 7, 2027, it continues on the terms that applied when you signed up: no payment method is required during the trial, and your Subscription is paused rather than charged if you have not added one before the trial ends.
+If you signed up for a free trial before January 1, 2027, it continues on the terms that applied when you signed up: no payment method is required during the trial, and your Subscription is paused rather than charged if you have not added one before the trial ends.
 
 **Promotion codes.** You may enter a promotion code when you provide your payment method. A code entered at signup is applied to your Subscription when the trial period starts, or when you resume a paused Subscription, and a discount that lasts for a set number of months runs from the date it is applied. Promotion codes may be subject to an expiry date, eligibility conditions, or other restrictions, and have no cash value.
 
@@ -331,7 +331,7 @@ Email is currently our only support channel. If you have any questions, complain
 ## Changelog
 All versions are available in the [AvaCode Solutions public-contracts repository on GitHub](https://github.com/avacodesolutions/public-contracts).
 
-- v3.0 (January 7, 2027) Changed the free trial in Section 5 for new signups: a payment method is now required to start it; Organizations have thirty (30) days to publish a Course and enroll their first Learner, after which the Subscription is paused, without charge, if no one has been enrolled; the first enrollment starts a fourteen (14) day trial period, after which the Subscription automatically becomes paid unless canceled; added reminders before each period ends, terms for promotion codes entered at signup, and cancellation during the trial; free trials signed up for earlier keep their previous terms
+- v3.0 (January 1, 2027) Changed the free trial in Section 5 for new signups: a payment method is now required to start it; Organizations have thirty (30) days to publish a Course and enroll their first Learner, after which the Subscription is paused, without charge, if no one has been enrolled; the first enrollment starts a fourteen (14) day trial period, after which the Subscription automatically becomes paid unless canceled; added reminders before each period ends, terms for promotion codes entered at signup, and cancellation during the trial; free trials signed up for earlier keep their previous terms
 - v2.8 (October 14, 2026) Added Section 13 (Paid Courses Through Your Stripe Account), and renumbered the Sections after it: Organizations may connect their own Stripe account through the "Inbox Academy" Stripe App, which may be offered in Stripe's external testing stage, so that Learners' payments unlock paid parts of Courses; disclosed the Stripe permissions the app requests and the data involved; set out that the Organization is the seller and is responsible for its Stripe account, prices, taxes, receipts, refunds, disputes, and compliance with Stripe's terms, and that we take no fee; described what happens when a payment notification is delayed or a payment cannot be matched; clarified that Stripe is not our subprocessor for these payments; and extended indemnification to these sales
 - v2.7 (October 7, 2026) Removed the statement of whether Organizations and Courses are public or private by default; you choose the visibility of each
 - v2.6 (September 2, 2026) Disclosed the ability for any Organization User to connect third-party AI assistants via our Model Context Protocol (MCP) service, acting within their role (read-only for Instructor and Viewer); expanded the AI-Assisted Features section to cover AI connections, input and output responsibilities, ownership of AI-generated output, per-Organization usage limits (including separate read and write caps on trial), and anti-circumvention and acceptable-use rules; clarified that connected AI clients are not subprocessors
