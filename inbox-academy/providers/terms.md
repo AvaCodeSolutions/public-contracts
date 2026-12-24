@@ -1,6 +1,6 @@
 # InboxAcademy: Course Provider Terms of Service
 
-**Effective Date:** October 14, 2026
+**Effective Date:** January 7, 2027
 **Legal Entity:** AvaCode Solutions LLC-FZ
 **Registered in:** Meydan Free Zone, Dubai, UAE
 **Contact:** legal@inboxacademy.io
@@ -71,11 +71,24 @@ The Platform is offered under one or more Subscription plans, each with differen
 
 We may change plan features, limits, and pricing from time to time, with reasonable notice to existing Subscribers for changes that materially affect a paid plan.
 
-Paid Subscriptions are billed and managed through Stripe. New paid signups may be eligible for a free trial period of fourteen (14) days, during which no payment method is required. If a trial is not converted to a paid Subscription before it ends, your Subscription shall automatically be paused rather than charged, and you shall lose access to features specific to paid plans until you subscribe. Usage beyond the limits included in your plan (such as additional Learners) may be billed as separate metered overage charges. The number of newsletter sendouts included is defined by your Subscription plan, as described on our pricing page.
+Paid Subscriptions are billed and managed through Stripe. Usage beyond the limits included in your plan (such as additional Learners) may be billed as separate metered overage charges. The number of newsletter sendouts included is defined by your Subscription plan, as described on our pricing page.
+
+**Free trial.** New paid signups may be eligible for one free trial per Organization. A valid payment method is required to start it, and you are not charged when you provide one. The free trial works as follows:
+
+- **Setup period.** Once you provide a payment method, you have thirty (30) days to publish a Course and enroll your first Learner in it. You are not charged during or at the end of this period if no one has been enrolled in any of your Courses.
+- **Trial period.** The first enrollment in any of your Courses ends the setup period and starts a trial period of fourteen (14) days. Any enrollment counts, whether or not the Learner has confirmed it, including your own, a test enrollment, and one made through your public Course page, an embedded form, or an integration. If your Organization already has enrollments when you provide a payment method, the trial period starts immediately. Newsletter subscriptions do not count.
+- **If no one is enrolled within the setup period.** Your Subscription shall automatically be paused rather than charged, and you shall lose access to features specific to paid plans until you resume it. If you resume a paused Subscription, billing starts immediately, without a further setup or trial period.
+- **When the trial period ends.** Unless you cancel before the trial period ends, your Subscription shall automatically become a paid Subscription, and you authorize us to charge your payment method, through Stripe, the price of your plan at that time and on a recurring basis for each billing period after that, until you cancel.
+
+We shall send a reminder to the email address associated with your account before the setup period ends and before the trial period ends. You may cancel at any time during either period, as described below, and you will not be charged for the plan.
+
+If you signed up for a free trial before January 7, 2027, it continues on the terms that applied when you signed up: no payment method is required during the trial, and your Subscription is paused rather than charged if you have not added one before the trial ends.
+
+**Promotion codes.** You may enter a promotion code when you provide your payment method. A code entered at signup is applied to your Subscription when the trial period starts, or when you resume a paused Subscription, and a discount that lasts for a set number of months runs from the date it is applied. Promotion codes may be subject to an expiry date, eligibility conditions, or other restrictions, and have no cash value.
 
 You are responsible for keeping your billing information current and for all charges incurred under your Subscription. Except as set out in Section 15 (Service Credit & Refund Policy), fees are non-refundable.
 
-You can view invoices, update payment details, and manage or cancel your Subscription at any time via the [Stripe customer portal](https://billing.stripe.com/p/login/6oU28scRQ3M76z35ZMcjS00), or directly on the Platform from the Subscription page under your account menu. When you cancel, your Subscription remains active, and you will retain access to its features, until the end of your current paid billing period. You will not be charged again after that date, and your Subscription will then be paused as described above.
+You can view invoices, update payment details, and manage or cancel your Subscription at any time via the [Stripe customer portal](https://billing.stripe.com/p/login/6oU28scRQ3M76z35ZMcjS00), or directly on the Platform from the Subscription page under your account menu. When you cancel, your Subscription remains active, and you will retain access to its features, until the end of your current setup period, trial period, or paid billing period, as applicable. You will not be charged again after that date, and your Subscription will then be paused as described above.
 
 ---
 
@@ -318,6 +331,7 @@ Email is currently our only support channel. If you have any questions, complain
 ## Changelog
 All versions are available in the [AvaCode Solutions public-contracts repository on GitHub](https://github.com/avacodesolutions/public-contracts).
 
+- v3.0 (January 7, 2027) Changed the free trial in Section 5 for new signups: a payment method is now required to start it; Organizations have thirty (30) days to publish a Course and enroll their first Learner, after which the Subscription is paused, without charge, if no one has been enrolled; the first enrollment starts a fourteen (14) day trial period, after which the Subscription automatically becomes paid unless canceled; added reminders before each period ends, terms for promotion codes entered at signup, and cancellation during the trial; free trials signed up for earlier keep their previous terms
 - v2.8 (October 14, 2026) Added Section 13 (Paid Courses Through Your Stripe Account), and renumbered the Sections after it: Organizations may connect their own Stripe account through the "Inbox Academy" Stripe App, which may be offered in Stripe's external testing stage, so that Learners' payments unlock paid parts of Courses; disclosed the Stripe permissions the app requests and the data involved; set out that the Organization is the seller and is responsible for its Stripe account, prices, taxes, receipts, refunds, disputes, and compliance with Stripe's terms, and that we take no fee; described what happens when a payment notification is delayed or a payment cannot be matched; clarified that Stripe is not our subprocessor for these payments; and extended indemnification to these sales
 - v2.7 (October 7, 2026) Removed the statement of whether Organizations and Courses are public or private by default; you choose the visibility of each
 - v2.6 (September 2, 2026) Disclosed the ability for any Organization User to connect third-party AI assistants via our Model Context Protocol (MCP) service, acting within their role (read-only for Instructor and Viewer); expanded the AI-Assisted Features section to cover AI connections, input and output responsibilities, ownership of AI-generated output, per-Organization usage limits (including separate read and write caps on trial), and anti-circumvention and acceptable-use rules; clarified that connected AI clients are not subprocessors
