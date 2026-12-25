@@ -50,6 +50,8 @@ We provide the technology that stores, schedules, and delivers your Content. We 
 
 To register an Organization, you must be able to form a legally binding contract. We do not currently require you to verify your identity or provide detailed information about your Organization in order to create and use an account. Where you do provide account or profile information, you agree that it is accurate and kept up to date.
 
+Registration is complete once your Organization has a Subscription. Depending on the plan, this means adding a payment method or entering a promotion code that makes one unnecessary (see Section 5). Until then, your Organization is inactive and you cannot use the Platform's features. If you do not complete registration within seven (7) days of creating your account, we may delete it as described in Section 16.
+
 You must not create or operate an Organization account by impersonating any other person or entity, or by misrepresenting your affiliation with any person or entity.
 
 You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your Organization account.
@@ -84,7 +86,7 @@ We shall send a reminder to the email address associated with your account befor
 
 If you signed up for a free trial before December 25, 2026, it continues on the terms that applied when you signed up: no payment method is required during the trial, and your Subscription is paused rather than charged if you have not added one before the trial ends.
 
-**Promotion codes.** You may enter a promotion code when you provide your payment method. A code entered at signup is applied to your Subscription when the trial period starts, or when you resume a paused Subscription, and a discount that lasts for a set number of months runs from the date it is applied. Promotion codes may be subject to an expiry date, eligibility conditions, or other restrictions, and have no cash value.
+**Promotion codes.** You may enter a promotion code when you provide your payment method. A code entered at signup is applied to your Subscription when the trial period starts, or when you resume a paused Subscription, and a discount that lasts for a set number of months runs from the date it is applied. A promotion code that makes your plan free of charge for an unlimited time does not require a payment method: your Subscription starts when you enter it, without a setup or trial period. Promotion codes may be subject to an expiry date, eligibility conditions, or other restrictions, and have no cash value.
 
 You are responsible for keeping your billing information current and for all charges incurred under your Subscription. Except as set out in Section 15 (Service Credit & Refund Policy), fees are non-refundable.
 
@@ -277,6 +279,8 @@ We may suspend or terminate your access to the Platform, in whole or in part, if
 
 Independently of the preceding paragraph, and without any obligation to provide prior notice, we may also remove an Organization's account where: (a) the Organization has no active paid Subscription; (b) the Organization has not created any Content; and (c) no Organization User has accessed the account for a continuous period of sixty (60) days or more. Removal under this paragraph may include the permanent deletion of the Organization's account and any associated data.
 
+Separately, where registration is not completed within seven (7) days of the account being created (see Section 4), we may permanently delete the Organization, the user account that registered it (unless that user belongs to another Organization), and the data provided during registration, without further notice. We may keep a record of any request not to receive emails from us, so that we can continue to honor it. You may register again at any time. This paragraph does not apply to an Organization that has ever had a Subscription.
+
 You may cancel your Subscription at any time via the [Stripe customer portal](https://billing.stripe.com/p/login/6oU28scRQ3M76z35ZMcjS00) or directly on the Platform from the Subscription page under your account menu, or close your Organization account by contacting our support team at support@inboxacademy.io. Upon termination, your right to access the Platform ends, and we may delete or anonymize your Content and Learner Data after a reasonable retention period, in accordance with our Privacy Policy, unless a longer retention period is required by law.
 
 ---
@@ -331,6 +335,7 @@ Email is currently our only support channel. If you have any questions, complain
 ## Changelog
 All versions are available in the [AvaCode Solutions public-contracts repository on GitHub](https://github.com/avacodesolutions/public-contracts).
 
+- v3.1 (December 25, 2026) Set out in Section 4 when registration is complete, and that an Organization is inactive until then; added to Section 16 the right to delete, without further notice, accounts whose registration is not completed within seven (7) days; Organizations that have ever had a Subscription are not affected; clarified in Section 5 that a promotion code that makes a plan free of charge for an unlimited time does not require a payment method
 - v3.0 (December 25, 2026) Changed the free trial in Section 5 for new signups: a payment method is now required to start it; Organizations have thirty (30) days to publish a Course and have their first enrollment confirmed, after which the Subscription is paused, without charge, if none has been; the first confirmed enrollment starts a fourteen (14) day trial period, after which the Subscription automatically becomes paid unless canceled; added reminders before each period ends, terms for promotion codes entered at signup, and cancellation during the trial; free trials signed up for earlier keep their previous terms
 - v2.8 (October 14, 2026) Added Section 13 (Paid Courses Through Your Stripe Account), and renumbered the Sections after it: Organizations may connect their own Stripe account through the "Inbox Academy" Stripe App, which may be offered in Stripe's external testing stage, so that Learners' payments unlock paid parts of Courses; disclosed the Stripe permissions the app requests and the data involved; set out that the Organization is the seller and is responsible for its Stripe account, prices, taxes, receipts, refunds, disputes, and compliance with Stripe's terms, and that we take no fee; described what happens when a payment notification is delayed or a payment cannot be matched; clarified that Stripe is not our subprocessor for these payments; and extended indemnification to these sales
 - v2.7 (October 7, 2026) Removed the statement of whether Organizations and Courses are public or private by default; you choose the visibility of each
